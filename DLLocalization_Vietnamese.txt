@@ -106,7 +106,7 @@ Không cần chạm khi đang ở trên không.
 Đừng chạm khi đến điểm kết thúc.
 Bạn có thể thay đổi ngoại hình của nhân vật bằng cách chọn vào thứ này.
 Hoàn thành hoàn hảo cấp độ khi thu thập đủ kim cương và vương miện.
-THÀNH TÍCH
+Thành tích
 [Đã ẩn] 
 Hoàn thành: #x#
 #x# - Hoàn thành
@@ -115,24 +115,24 @@ Hoàn thành: #x#
 Hoàn thành #x# để nhận
 Thu thập toàn bộ kim cương ở #x# để nhận
 Thu thập toàn bộ vương miện ở #x# để nhận
-Bí ẩn về loài Rồng
-Tìm ít nhất một con đường ẩn trong màn chơi  "Truyền Thuyết Về Loài Rồng"  để có được thành tích này 
+Bí ẩn Đất Rồng
+Tìm lối đi ẩn trong màn chơi  "Truyền Thuyết Đất Rồng"  để có được thành tích này 
 Nó là Paimon ư?
 Hay là lần sau chúng ta cùng nhau khám phá phía trước nhé?
 M. Ê.  C. U. N. G.
-Tìm con đường bí ẩn trong màn chơi  "Mê Cung"  để có được thành tích này 
+Tìm lối đi ẩn trong màn chơi  "Mê Cung"  để có được thành tích này 
 Chủ nghĩa hoà bình
 Đi vào cái kết có hậu trong  Chiến tranh 
 Tiệc ăn mừng kỉ niệm lần thứ 2
 Giáng sinh vui vẻ......\nvà Kỉ niệm lần thứ 2
-Bậc Thầy Không Đá Quý
-Chạm trán kẻ thoát ngục trong Phiêu Lưu 
+Bậc Thầy Né Kim Cương
+Chạm trán kẻ thoát ngục trong màn chơi Phiêu Lưu 
 Bầu trời đầy sao
 Không gian đầy sao hứa hẹn những bất ngờ thú vị.
 Sơ Đồ Phím
 Chờ Bàn Phím Nhập Vào\nNhấn phím mà bạn muốn sử dụng hoặc nhấn bất kỳ nút chuột nào để khôi phục mặc định
 Trở lại
-Dừng trò chơi
+Tạm dừng trò chơi
 Điểu khiển nhân vật
 Đường chỉ dẫn
 Cài đặt
@@ -172,7 +172,7 @@ Chạm
 Chúng ta đã đi được đến đây, tất cả là nhờ có bạn.\nHãy nhớ, chúng ta là một gia đình.
 Tại sao...
 Mọi thứ ngày càng tệ hơn...
-Thế giới kết thúc
+Tận Thế
 "Hãy theo đuổi ngôi sao của bạn!" -Dante
 "Một khi bạn đã nếm trải cảm giác bay, bạn sẽ mãi bước đi trên mặt đất với ánh mắt hướng về bầu trời" \n\t\t\t\t\t\t\t\t -Leonardo Da Vinci
 Bạn không hề cô đơn.
@@ -219,8 +219,8 @@ Mùa Đông
 Thảo Nguyên
 Miền Tây
 Lễ Tình Nhân
-Halloween
-Hẻm Núi Thanh Bình
+Ngày Halloween
+Con Hẻm
 Sa Mạc
 Cơn Bão
 Cơn Bão
@@ -230,7 +230,7 @@ Cơn Bão
 Mê Cung
 Trái Đất
 Lễ Hội Pháo Hoa
-Giáng Sinh
+Đêm Giáng Sinh
 Mùa Thu
 Pha Lê
 Kỉ Niệm 3 Năm
@@ -238,7 +238,7 @@ Kỉ niệm 5 Năm
 Sự Hỗn Loạn
 Nhà Thờ
 Nhà Thờ
-Câu Chuyện Về Các Thuỷ Thủ
+Truyền Thuyết Các Thuỷ Thủ
 Truyền Thuyết Về Sát Thủ
 Khu Vườn Trung Quốc
 Cuộc Đua
@@ -248,13 +248,13 @@ Chuyện Tình Lãng Mạn
 Mùa Xuân
 Lễ Hội Ngày Xuân
 Samurai
-Truyền Thuyết Về Loài Rồng
+Truyền Thuyết Đất Rồng
 Chú Vịt Xấu Xí
 Trò Chơi Điện Tử
 Xuất Hành
 Đại Dương
 Kim Ngưu
-Giấc Mơ Trên Bầu Trời
+Giấc Mơ Bầu Trời
 Bóng Rổ
 Bữa Tiệc Giáng Sinh
 Hành Trình Xuyên Ấn Độ
@@ -267,7 +267,7 @@ Khúc Hát Ru Mùa Xuân
 Ngày Halloween Bí Ẩn
 Công Viên Giải Trí
 Faded - Alan Walker
-Faded (Dễ)
+Faded (Bản Hướng Dẫn)
 Despacito
 Alone - Alan Walker
 Vườn Thiền
@@ -544,12 +544,12 @@ Máy chủ hiện tại đang bảo trì. Bạn có thể đăng nhập vào tr�
 Nhiệm Vụ
 Làm mới trong: {0}
 Đăng nhập vào trò chơi
-Hoàn thành màn chơi này {0} lần
+Hoàn thành màn chơi bất kì {0} lần
 Tiêu {0} Lượt Chơi
 Tiêu {0} Đá Quý
 Thua {0} lần trong bất kì màn chơi
 Lấy {0} Kim Cương trong bất kì màn chơi
-Lấy {0} Vương Miện trong bất kỳ màn chơi
+Lấy {0} Vương Miện trong bất kì màn chơi
 Hồi sinh {0} lần trong bất kì màn chơi
 Nhận Đá Quý
 Màn chơi có tương tác đặc biệt
@@ -572,3 +572,19 @@ Thoát trò chơi
 Màn chơi trước
 Trang trước
 Trang sau
+Âm thanh
+Âm lượng tổng
+Khởi động Steam thất bại, vui lòng khởi động lại trò chơi.
+Không thể kết nối đến Steam. Vui lòng đảm bảo rằng Steam đang chạy và khởi động lại trò chơi.
+Steam có vẻ đã lỗi thời, vui lòng đảm bảo rằng Steam đã được cập nhật ở phiên bản mới nhất.
+Lỗi Steam
+Không thể đọc dữ liệu trên Steam Cloud vì đã bị hỏng.\nCó thể do bạn đã thoát trò chơi trong khi đang lưu, khiến dữ liệu không được ghi đầy đủ vào bản lưu.\nTrò chơi đã thử đọc bản lưu từ bộ nhớ đệm cục bộ nhưng vẫn thất bại.\nBạn có thể chọn tạo bản lưu mới và vào trò chơi. Bạn có muốn tiếp tục không?
+Lỗi Steam Cloud
+Bật đường chỉ dẫn trong màn chơi này sẽ đưa bạn vào Chế độ luyện tập: Mọi điểm số sẽ không được tính vào tiến trình màn chơi và Nhiệm Vụ, bạn sẽ không thể nhận bất kỳ phần thưởng nào, và sẽ không thể nhận thành tựu. Bật chứ?
+Chế độ luyện tập
+Chế độ luyện tập
+CẢNH BÁO: NHẠY CẢM VỚI ÁNH SÁNG/ĐỘNG KINH
+<b>HÃY ĐỌC CẢNH BÁO NÀY TRƯỚC KHI CHƠI</b>\n\nMột tỉ lệ rất nhỏ người chơi có thể bị động kinh hoặc bị ngất xỉu tạm thời/hoa mắt khi tiếp xúc đến ánh sáng nhấp nháy hoặc kiểu ánh sáng. Kể cả người không có tiền sử bệnh về động kinh cũng có thể bị triệu chứng động kinh hoặc co giật khi chơi trò chơi.\n\nNếu bạn hoặc người quen của bạn có tiền sử bệnh về động kinh hoặc đã bị co giật dưới bất kỳ hình thức nào, hãy tham khảo ý kiến bác sĩ trước khi chơi bất kì trò chơi điện tử nào.\n\nNGỪNG CHƠI NGAY LẬP TỨC và liên hệ với bác sĩ nếu bạn hay con bạn có những triệu chứng sau: Chóng mặt, tầm nhìn thay đổi, mắt hoặc cơ co giật, tăng động, mất ý thức, mất phương hướng hoặc bị rối loạn. Các bậc phụ huynh nên theo dõi hoặc nhắc nhở con mình về những triệu chứng trên.\n\nBạn có thể giảm rủi ro về những triệu chứng động kinh nhạy cảm với ánh sáng bằng cách sau: Giữ khoảng cách khi tiếp xúc với màn hình, chơi bằng màn hình nhỏ hơn, chơi ở phòng có đủ ánh sáng và đừng chơi trò chơi khi bạn đang uể oải hoặc đuối sức
+Bảng xếp hạng Steam
+Đường chỉ dẫn
+Mở khóa màn chơi

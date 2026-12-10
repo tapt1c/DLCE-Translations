@@ -1,0 +1,590 @@
+Lietuvių
+English
+lt
+Dancing Line
+Kalba
+SEKITE MUS
+Įkeliama
+Gauti Kubų
+kad žaisti būtų maloniau\nnaudokite ausines
+Vaizdo įrašas nepasiekiamas
+Žiūrėkite vaizdo įrašą, kad laikinai atrakintumėte
+Nemokamas Atrakinimas
+Atrakinti
+Atrakintas naujas lygis:
+Gauti {0} Nemokamai
+Pirkti {0} Kubų
+Neriboti Kubai
+Papildymas po: {0}
+Kubai papildyti. Šokime dar kartą.
+bakstelėkite, kad pradėtumėte
+GERAI
+Taip
+Ne
+Įjungta
+Išjungta
+Atšaukti
+Pristabdyta
+Kokybė
+Labai Žema
+Žema
+Vidutinė
+Aukšta
+Ypač aukšta
+Didžiausia
+Kraštų Glodinimas
+Garsas
+Vertikalioji sinchronizacija
+Sinchronizavimas
+Automatinis Reguliavimas
+Muzikos Delsa
+Lietimo Atsakas
+Patvirtinti Išėjimą
+Ar norite išeiti iš žaidimo?
+Apie
+Versija
+Lygių Kūrėjai
+Lokalizavimo Komanda
+Bilibili
+YouTube
+Galutinio Naudotojo Licencijos Sutartis
+Privatumo Politika
+Discord
+Rodymo Režimas
+Išskirtinis Viso Ekrano Režimas
+Viso Ekrano Langas
+Lango režimas
+Vertikaliai
+Horizontaliai
+Raiška
+Tęsti nuo paskutinio kontrolinio taško?
+Iki #Naujo Rekordo# dar trūksta #X%#
+Iki #Kito Kontrolinio Taško# dar trūksta #X%#
+Iki #Užbaigimo# dar trūksta #X%#
+Nemokamai
+Tęsti
+Ieškoti
+Ištrinti Duomenis
+Duomenys iš naujo nustatyti. Paleiskite žaidimą iš naujo.
+Užbaigus šį procesą, jūsų žaidimo duomenys bus ištrinti. Būkite atsargūs.
+Atminkite, kad užbaigus šį procesą jūsų „Dancing Line“ duomenys (įskaitant asmens informaciją ir visus kitus naudojantis „Dancing Line“ produktais sukurtus duomenis) bus visam laikui ištrinti ir jų atkurti nebus galima. Prieš tęsdami gerai pagalvokite.
+Ištrinti
+Duomenys trinami…\nBus išvalyti debesies ir vietiniai išsaugojimai
+Prieinamumas
+Ar gali pasiekti X% žaidime „Dancing Line“? Žaisk kartu su manimi!
+Peržiūrėti Derinimo Žurnalus
+Atkurti Numatytuosius Nustatymus
+Teisinė Informacija ir Privatumas
+Prieš naudodamiesi programa turite sutikti su mūsų galutinio naudotojo licencijos sutartimi ir privatumo politika.
+Sutikti ir tęsti
+Išeiti iš žaidimo
+Įvesties / Išvesties Buferio Dydis
+Garso Išvesties Delsa
+Lietimo Įvesties Delsa
+BETA VERSIJA ##UID# NEPLATINTI
+Giroskopo Efektai
+Game Center
+Atsiimti
+Kasdienės Nemokamos Žvaigždės
+Galima atsiimti po {0}
+Uždėta
+Uždėti
+Nemokami Atgaivinimai: {0}/{1}
+Ar norite išleisti {0} žvaigždžių, kad laikinai atrakintumėte pagalbinę liniją?
+Nepavyko atsiimti kasdienių nemokamų žvaigždžių: nepavyko patikrinti laiko.
+Išplėstiniai Nustatymai
+Šis nustatymas taikomas tik dabartiniam lygiui ir leidžia kiekvienam lygiui atskirai reguliuoti delsą pagal bendrą muzikos delsą.\n\n<b>Faktinė Delsa = Lygio Delsa + Bendroji Delsa</b>
+Apdovanojimai
+Apdovanojimai: {0}
+Surinkta {0} deimantų lygyje: {1}
+Surinkta {0} karūnų lygyje: {1}
+Užbaigtas lygis: {0}
+Sekite ritmą ir bakstelėkite bet kur, kad pakeistumėte kryptį.
+Šis žaidimas skirtas žaisti įjungus muziką.
+Nebandykite braukti. Tai neveikia.
+Skrendant bakstelėti nebūtina.
+Nebakstelėkite įskrisdami į piramidę 45° kampu.
+Veikėjo išvaizdą galite pakeisti spustelėję plūduriuojantį kubą.
+Surinkite visus deimantus ir karūnas, kad lygius įveiktumėte tobulai.
+Pasiekimai
+[Paslėpta] 
+Užbaigta: #x#
+#x# – Užbaigta
+#x# – 10 Deimantų
+#x# – 3 Karūnos
+Užbaikite #x#
+Surinkite visus deimantus lygyje #x#
+Surinkite visas karūnas lygyje #x#
+Drakonijos Paslaptis
+Raskite bent vieną slaptą kelią „Drakonijos Pasakose“
+Ar tai Paimonas?
+Gal priešakyje esančią vietovę patyrinėsime vėliau?
+L.A.B.I.R.I.N.T.A.S.
+Raskite slaptą kelią „Labirinte“
+Pacifizmas
+Pasirinkite taikų siužetą „Kare“
+Antrojo Jubiliejaus Vakarėlis
+Linksmų Kalėdų……\nir antrojo jubiliejaus proga
+Meistras be Brangakmenių
+Sutikite iš požemio pabėgusį kalinį „Nuotykyje“
+Žvaigždėtas Dangus
+Žvaigždėtas skliautas žada malonių staigmenų
+Klavišų Priskyrimas
+Laukiama įvesties…\nPaspauskite norimą klaviatūros arba valdiklio mygtuką
+Atgal
+Pristabdyti Žaidimą
+Veikėjo Valdymas
+Pagalbinė Linija
+Nustatymai
+Išvaizda
+Kairėn
+Dešinėn
+Patvirtinti
+Paleisti iš naujo
+Pasiekimai
+Backspace
+Enter
+Enter
+ESC
+Tarpas
+Kairysis WIN
+Dešinysis WIN
+Kairysis CMD
+Dešinysis CMD
+▲
+▼
+◀
+▶
+Kairysis Shift
+Dešinysis Shift
+Kairysis Option
+Dešinysis Option
+Kairysis CTRL
+Dešinysis CTRL
+Kairysis Option
+Dešinysis Option
+Meniu
+Užbaigta
+Kontrolinis taškas
+Linksmų Kalėdų
+Surinkti
+Bakstelėti
+Be jūsų tai nebūtų įmanoma.\nMes esame vieningi.
+Kodėl…
+Viskas tik blogėja…
+Pasaulio Pabaiga
+Sek savo žvaigždę! – Dantė
+Kartą pakilęs skristi, vaikščiosi žvelgdamas į dangų. \n\t\t\t\t\t\t\t\t Leonardas da Vinčis
+Tu ne vienas.
+Nesigailėk nieko, kai kalbama\napie meilę ir maistą.
+Įprastas
+Ausinės
+Popierius
+Dzeusas
+Chaosas
+Kalnai
+Kiniškas Teptukas
+Stebuklingoji Ragana
+Šliaužimas
+Domino
+Modulis
+Šviesa
+Sniego gniūžtė
+Strėlė
+Banginis
+Sniego Rūkas
+Stalagmitas
+Klounas
+Skraidantis Debesis
+Gyvatė
+Želė
+Stebuklingasis Apsiaustas
+Skeletas su Bomba
+Balionas
+Ugnies kamuolys
+Piramidė
+Kamuolys
+Žydras Kamuolys
+Juodas Kamuolys
+Paprastas Kamuolys
+Krepšinio kamuolys
+Žvaigždžių Galia
+Robotas
+Nepavadintas Lygis
+Pradžia
+Laikas
+Pianinas
+Paplūdimys
+Žiema
+Savana
+Vakarai
+Valentino Diena
+Helovinas
+Skersgatvis
+Dykuma
+Audra
+Audra
+Kalnai
+Lygumos
+Lygumos
+Labirintas
+Žemė
+Fejerverkų Rojus
+Kūčių Vakaras
+Ruduo
+Kristalas
+Trečiasis Jubiliejus
+Penktasis Jubiliejus
+Chaosas
+Katedra
+Katedra
+Jūreivio Pasakojimas
+Žudiko Legenda
+Kiniškas Sodas
+Lenktynės
+Netrukus
+Pabaiga – Theo5970
+Romantika
+Pavasaris
+Kinų Naujieji Metai
+Samurajus
+Drakonijos Pasakos
+Bjaurusis Ančiukas
+Vaizdo Žaidimas
+Išėjimas
+Vandenynas
+Jaučio Zodiako Ženklas
+Dangaus Svajonė
+Krepšinis
+Kalėdų Vakarėlis
+Kelionė po Indiją
+Karas
+Paslaptis
+Futbolas
+Hiphopo Evoliucija
+Velykos
+Pavasario Lopšinė
+Helovino Galvosūkis
+Pramogų Parkas
+Faded – Alan Walker
+Faded (Mokomoji Versija)
+Despacito
+Alone – Alan Walker
+Dzeno Sodas
+Samurajus HD
+Ranča
+Faded – Alan Walker
+All About Us
+Evoliucija (P13)
+Desertų Stebuklų Šalis
+Kosmosas
+Atradimas – Chronos
+Nuotykis
+Apokalipsė
+Kelionė
+Matematika
+Dulksna
+Klajonės
+Tuštuma
+Prisiminimas
+Pykčio Audra
+Nėra
+Kalėdinė Kepurė
+Bambukinis Sraigtasparnis
+Burtininko Skrybėlė
+Meksikietiška Skrybėlė
+Katiliukas
+Mielo Šuniuko Kepurė
+Dvaselė
+Žiurkė
+Atsisiunčiamas naujas lygis
+Palaikykite interneto ryšį
+Įvesties Indikatorius
+Nepavyko atsisiųsti lygio
+Išvalyti Podėlį
+Ar norite išvalyti podėlį, įskaitant atsisiųstus lygių ir muzikos duomenis?
+Dabartinė versija #Current# pasenusi. Norėdami žaisti, turite atnaujinti bent iki #Latest#.
+Nepavyko įkelti reklamų konfigūracijos
+Bandyti dar kartą
+Ieškoma Naujinimų…
+Atnaujinama Konfigūracija
+Atsisiunčiami Naujinimai
+Kelionė dar nesibaigė…
+Dar laukia daugiau…
+Ačiū visiems „Dancing Line“ žaidėjams!
+Būtina Atnaujinti
+Bendrasis Sinchronizavimo Reguliavimas
+Lygio Sinchronizavimo Reguliavimas
+Automatinis Taisymas
+Bendrinti
+Kopijuoti Tekstą
+Išsaugoti Paveikslėlį
+Kopijuoti Paveikslėlį
+Pasirinkite, ką išvalyti
+Ištrinti Žaidimo Pažangą
+Naujas Rekordas
+Tobula
+Neparduodama
+Natų Iššūkis
+Natų Parduotuvė
+Išparduota
+Žvaigždės × {0}
+Kubai × {0}
+Iššūkis
+Antradienis — Sekmadienis
+Taisyklės
+Tobulai įveikite šį lygį ir gaukite natų!
+Natų iššūkis baigėsi. Bandykite kitą kartą!
+• Šiame renginyje jūsų užduotis – surinkti visus deimantus ir karūnas bei įveikti lygį su vienu kubu. Ir atminkite: atgaivinti negalima! Ar priimate iššūkį?\n\n• Žaidimo metu pagalbinės linijos išjungtos, tad viskas priklauso nuo jūsų įgūdžių!\n\n• Tobulai įveikę lygį, nepamirškite grįžti į renginio puslapį ir atsiimti apdovanojimų!
+Nepavyko prisijungti prie interneto. Patikrinkite ryšio stabilumą ir bandykite dar kartą.
+Daiktas Iškeistas
+Sėkmingai iškeista: #item#
+Ar norite iškeisti #item#?
+Parduotuvė atnaujinama kiekvieną pirmadienį
+Natų parduotuvė atnaujinta. Peržiūrėkite naujienas!
+Šios savaitės natų iššūkis jau pasiekiamas. Ateikite įveikti lygius!
+Boulingo Kamuolys
+Teniso Kamuoliukas
+Iššūkis Įveiktas: #Level#
+Tęsti atsisiuntimą naudojant mobiliuosius duomenis?
+Įspėjimas dėl Mobiliųjų Duomenų
+Klaida
+Įvyko nežinoma klaida!
+Slėpti Žymeklį
+Kai Nejuda
+Žaidžiant
+Niekada
+Oficialus
+Remiksas
+Renginys
+Sezonas
+Originalus
+Ankstesnis
+Gerbėjų sukurtas
+Max Studio
+WINDER Studio
+Prisijunkite prie „Game Center“ sistemos nustatymuose
+Būsenos Juosta
+DLRS GAS
+Profilis
+Paskyros Nustatymai
+Naudotojo Vardas: {0}\nNaudotojo ID: {1}
+Kadrų Dažnis
+Rodyti Kadrų Dažnį
+Serveris
+Kelių Prisilietimų Palaikymas
+Come & Get It – Selena Gomez
+Daina
+Nukopijuota į iškarpinę
+Programos Piktograma
+Eksportuoti Žaidimo Pažangą
+Importuoti Žaidimo Pažangą
+Tuštumos Medis
+Įeikite į slaptą kelią „Tuštumoje“
+Automatinis bakstelėjimas gali būti netikslus, kol lygis neatsisiųstas.
+Atnaujinama Žaidimo Duomenų Bazė
+Numatytasis
+Žalia
+Duetas
+QQ Grupė
+QQ Kanalas
+Atvaizdavimo Raiška
+Automatinis
+Skrybėlės
+Nusiimti
+Mokslinė Fantastika
+https://dl-community.github.io/Docs/#/en/legal/eula
+https://dl-community.github.io/Docs/#/en/legal/privacy
+https://dl-community.github.io/Docs/#/dlce/level_information
+https://dl-community.github.io/Docs/#/en/dlce/localization
+užbaigta
+Mėlyna
+Geltona
+Klasikinė
+Garso Seansas Nutrauktas
+Sistemai nutraukus dabartinį garso seansą, žaidimas laikinai negali tęstis. Stenkitės nenaudoti programų ar procesų, galinčių trukdyti žaidimo garsui, ir bandykite dar kartą.
+Paskutinį Kartą Sinchronizuota: {0}\nDebesies Duomenų Versija: {1}
+Sinchronizuoti Dabar
+Sinchronizuojama per dažnai
+Sinchronizavimas sėkmingas
+Sinchronizuoti nepavyko
+Išsaugojimas Debesyje
+Paskutinį Kartą Sinchronizuota
+Debesies Duomenų Versija
+Sinchronizuojama…
+Naudoti Sistemos Kalbą
+Kopijuoti
+Atidaryti Išorinį Katalogą
+Tiesioginis katalogo atidarymas šiuo metu nepalaikomas. Spustelėkite mygtuką, kad nukopijuotumėte toliau nurodytą katalogą, ir atidarykite jį rankiniu būdu:\n\n#DIRECTORY#
+DL RS Games Paskyrų Sistema
+El. paštas…
+Slaptažodis…
+Prisiminti Naudotoją
+Prisijungimas prie Paskyros
+Prisijungti
+Registruotis
+Pamiršote Slaptažodį?
+Jungiamasi…
+Baigėsi prisijungimo laukimo laikas
+Klaida
+Neteisingas el. paštas arba slaptažodis
+Šios paskyros nėra leidžiamų paskyrų sąraše
+Šią paskyrą reikia aktyvinti
+Programa pasenusi. Patikrinkite, ar yra naujinimų.
+Sveiki, {0}!
+Sėkmingai prisijungta
+Įveskite el. paštą
+Įveskite slaptažodį
+Prisijungdami sutinkate su <b><color=#3d6ec0>DLRS GAS paslaugų teikimo sąlygomis</color></b>
+Neseniai Naudota Paskyra
+Naujas Prisijungimas
+Ar tikrai norite pašalinti paskyrą #name#?
+Atidaroma išorinėje naršyklėje…
+Ši paskyra užblokuota
+Atsisiunčiami naudotojo duomenys…
+Nepavyko įkelti žaidėjo duomenų
+Atsijungti
+Ar tikrai norite atsijungti nuo #USERNAME#?
+Atvirojo Kodo Bibliotekos
+https://dlce.fengyan.ip-ddns.com/#/en/legal/open-source
+Statistika
+Užbaigta
+Deimantai
+Karūnos
+Mirtys
+Lygių Įveikimo Bandymai
+Atgaivinimai
+Įveikimų Skaičius
+Surinkti Deimantai
+Surinktos Karūnos
+Uždirbtos Žvaigždės
+Išleistos Žvaigždės
+Gauti Energijos Kubai
+Panaudoti Energijos Kubai
+Gautos Natos
+Išleistos Natos
+Turimos Išvaizdos
+Turimos Skrybėlės
+Daugiaimtis Kraštų Glodinimas (#SHORT#)
+Greitasis Apytikslis Kraštų Glodinimas (#SHORT#)
+Laikinis Kraštų Glodinimas (#SHORT#)
+Popikselinis Morfologinis Kraštų Glodinimas (#SHORT#)
+AMD FidelityFX™ Super Resolution (#SHORT#)
+Planeta
+Žvaigždė
+Eiti į #LEVELNAME#
+Naudojant šią parinktį žaidimas gali strigti arba vaizdas gali būti rodomas netinkamai.
+Įspėjimas
+Garso Įrenginys
+Integruotas Garsiakalbis
+Garsiakalbiai
+Nepavyko rasti lygių, atitinkančių raktažodžius.
+Atitikti Visus
+Atitikti Bet Kurį
+Galima žaisti
+Prisijungti el. paštu ir slaptažodžiu
+Prisijungti naudojant OAuth
+Autorizavimas nepavyko. Bandykite dar kartą.
+Išjungti
+Įjungti
+Išjungus jūsų statistika bus išvalyta, o žaidimas nebefiksuos duomenų, kol funkcija vėl nebus įjungta.
+Programa pasenusi. Patikrinkite, ar yra naujinimų.
+Išpirkimo Kodas
+Įveskite išpirkimo kodą…
+Iškeisti
+Kodą bus galima panaudoti vėliau. Bandykite dar kartą.
+Išpirkimo kodas neteisingas arba jau panaudotas.
+Sėkmingai gauti šie daiktai:
+Lygis: #NAME#
+Išvaizda: #NAME#
+Skrybėlė: #NAME#
+Natos × {0}
+Galva Debesyse
+Paslaugų Teikimo Sąlygos
+Nepavyko patikrinti žaidimo aplinkos vientisumo.
+Steam Perdanga
+Paminklų Slėnis
+Meškiukas Cheetah
+Ozo Šalies Burtininkas
+Kinų Drakonas
+Garso Maišytuvas
+Monofoninis
+Stereofoninis
+4.0 Erdvinis Garsas
+5.0 Erdvinis Garsas
+5.1 Erdvinis Garsas
+7.1 Erdvinis Garsas
+Pasirinkti Lygį
+Lygių Rinkinys
+Pirkti per Steam
+Pirkite ir įdiekite šį DLC „Steam“ parduotuvėje
+Ankstesnis
+Lygio Pateikimas
+{0}s
+{0}m {1}s
+{0}h {1}m {2}s
+{0}h {1}m
+Nepavyko atsisiųsti naujinimų. Bandyti dar kartą?
+Yra naujų naujinimų. Reikia atsisiųsti {0}. Tęsti?
+Užmirštas Prieglobstis
+Nepavyko patikrinti naujinimų. Bandyti dar kartą?
+Nepavyko atsisiųsti naujinimų. Bandoma dar kartą…
+Bendradarbiavimas
+Praleisti Lygį
+Ar panaudoti {0} natų šiam iššūkio lygiui praleisti?
+Nepakanka natų. Norint praleisti, reikia bent {0}.
+{0}d {1}h
+Atnaujinama po: {0}
+Dekoracija
+Šiuo metu įjungta vertikalioji sinchronizacija. Kadrų dažnio nustatymai veikia tik ją išjungus.\nAr norite išjungti vertikaliąją sinchronizaciją?
+Šiuo metu vykdoma serverio priežiūra. Šiuo laikotarpiu žaisti nebus galima.\n\nPriežiūros priežastis: {0}\nPabaigos laikas: {1}
+Sekite tolesnius oficialius pranešimus.
+Jūsų paskyros seansas baigėsi. Galbūt prisijungėte iš kito įrenginio.\nPrisijunkite iš naujo.
+Šiuo metu vykdoma serverio priežiūra. Jos metu galite prisijungti prie žaidimo, tačiau paslauga gali veikti nestabiliai.\n\nPriežiūros priežastis: {0}\nPabaigos laikas: {1}
+Užduotys
+Atnaujinama po: {0}
+Prisijunkite prie žaidimo
+Įveikite bet kurį lygį {0} kartų
+Panaudokite {0} kubų
+Panaudokite {0} žvaigždžių
+Žūkite {0} kartų bet kuriame lygyje
+Surinkite {0} deimantų bet kuriame lygyje
+Surinkite {0} karūnų bet kuriame lygyje
+Atgimkite {0} kartų bet kuriame lygyje
+Gauti Žvaigždžių
+Specialioji Lygio Sąveika
+Šiame lygyje yra specialių sąveikų, kurias galima suaktyvinti palietus ekraną arba laikant nuspaustą klavišą.
+Nepavyksta prisijungti prie „Steam“ tinklo
+Steam Cloud
+Užrakintas Lygis
+1 funkcija
+2 funkcija
+3 funkcija
+4 funkcija
+5 funkcija
+Atgal
+Atšaukti
+Pirkti
+Kitas Lygis
+Pagrindinis Meniu
+Pradėti Lygį
+Išeiti iš Žaidimo
+Ankstesnis Lygis
+Ankstesnis Puslapis
+Kitas Puslapis
+Garsas
+Pagrindinis Garsumas
+Nepavyko inicijuoti „Steam“ kliento. Paleiskite žaidimą iš naujo.
+Nepavyksta prisijungti prie „Steam“ kliento. Įsitikinkite, kad jis veikia, ir paleiskite žaidimą iš naujo.
+Atrodo, kad „Steam“ klientas pasenęs. Įsitikinkite, kad naudojate naujausią versiją.
+Steam Klaida
+„Steam“ debesyje išsaugoti duomenys sugadinti ir jų perskaityti nepavyksta.\nTaip galėjo nutikti, jei išėjote iš žaidimo išsaugojimo metu ir duomenys buvo įrašyti nevisiškai.\nŽaidimas bandė perskaityti vietinio podėlio išsaugojimą, bet ir tai nepavyko.\nGalite pradėti žaidimą su nauju išsaugojimu. Ar norite tęsti?
+Steam Debesies Klaida
+Praktikos režimu įjungiama pagalbinė linija.\n\nSekite pagalbinę liniją, kad išmoktumėte maršrutą ir galėtumėte laisvai mėgautis viskuo, ką siūlo lygis.\n\nNeskubėkite ieškodami kelio pirmyn – rekordas gali palaukti. Praktikos režimu pasiekta pažanga nebus įskaitoma į rezultatus, užduotis ar pasiekimus.\n\nĮjungti praktikos režimą?
+Praktikos Režimas
+Praktikos Režimas
+ĮSPĖJIMAS: JAUTRUMAS ŠVIESAI / EPILEPSIJOS PRIEPUOLIAI
+<b>PRIEŠ ŽAISDAMI PERSKAITYKITE ŠĮ PRANEŠIMĄ</b>\n\nLabai nedidelei daliai žmonių tam tikri mirksinčios šviesos ar šviesos raštų tipai gali sukelti epilepsijos priepuolius arba sąmonės netekimą. Šiems žmonėms, taip pat ir tiems, kurie anksčiau nepatyrė priepuolių ar nesirgo epilepsija, žaidžiant vaizdo žaidimus gali pasireikšti epilepsijos simptomų ar priepuolių.\n\nJei jūs arba kuris nors jūsų artimasis serga epilepsija ar yra patyręs bet kokių priepuolių, prieš žaisdami bet kokį vaizdo žaidimą pasitarkite su gydytoju.\n\nNEDELSDAMI NUSTOKITE žaisti ir kreipkitės į gydytoją, jei jums arba jūsų vaikui pasireiškia bent vienas iš šių simptomų: galvos svaigimas, regėjimo pokyčiai, akių ar raumenų trūkčiojimas, nevalingi judesiai, sąmonės sutrikimas, orientacijos praradimas arba traukuliai. Tėvai turėtų stebėti vaikus arba jų paklausti apie šiuos simptomus.\n\nJautrumo šviesai sukeltų epilepsijos priepuolių riziką galite sumažinti laikydamiesi šių atsargumo priemonių: sėdėkite toliau nuo ekrano, naudokite mažesnį ekraną, žaiskite gerai apšviestoje patalpoje ir nežaiskite, kai esate mieguisti ar pavargę.
+Steam Lyderių Lentelė
+Pagalbinė Linija
+Lygio Atrakinimas
